@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shinta's Profile</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- NAVBAR START -->
+    <nav
+      class="navbar navbar-expand-lg bg-white border-bottom bg-body-tertiary fixed-top"
+    >
+      <div class="container">
+        <a class="navbar-brand" href="#">
+          <img src="img/HTML.png" alt="" height="28" />
+          My Portofolio</a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#hero"
+                >Hero</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#project">Project</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- NAVBAR END -->
+
+    <!-- HERO START -->
+    <section class="p-5 text-center bg-secondary text-white">
+      <div class="container">
+        <img
+          src="img/Shinta Photo.jpg"
+          class="img-fluid rounded-circle mt-5 mb-3"
+          style="width: 200px"
+        />
+        <h1 class="fw-bold">Shinta Aulia Priyatna</h1>
+        <p class="lead">
+          Student | Coding Enthusiast | Music Enjoyer | Cat Lover
+        </p>
+      </div>
+    </section>
+    <!-- HERO END -->
+
+    <!-- ABOUT START -->
+    <section id="about" class="p-5">
+      <div class="container">
+        <div class="row align-items-center justify-content-center">
+          <div class="col-md-6">
+            <h2 class="fw-bold mb-3 text-center">About Me</h2>
+            <p class="text-center">
+              Hi, I'm Shinta, most people just call me Tata. I'm a female coder
+              who loves learning about everything. But I often have to deal with
+              my own laziness and boredom. I enjoy creating unique things,
+              that's why I love crafting and world music is totally my thing!
+              I'm an introvert, but not the kind people say "can't be friends
+              with." I'm easygoing with people who make me feel safe around
+              them. One more thing, I’m a huge cat lover! I have two cats. Their
+              names are Sleepy and Labubu. Between the two, Eepy’s the older
+              one.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ABOUT END -->
+
+    <!-- PROJECT START -->
+    <section id="projects" class="bg-dark-subtle p-5">
+      <div class="container text-center">
+        <h2 class="fw-bold mb-5">My Project</h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+              <img
+                src="img/PROJECT1.jpg"
+                class="card-img-top"
+                alt="Project 1"
+              />
+              <div class="card-body">
+                <h5 class="card-title fw-bold">Sistem Manajemen Keuangan</h5>
+                <p class="card-text">
+                  Ide proyek ini berasal dari kakak tingkat PSTI lalu akulah
+                  yang berperan merealisasikan ide tersebut. Proyek ini dibuat
+                  saat mata kuliah Pemrograman Dasar.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+              <img
+                src="img/PROJECT3.jpg"
+                class="card-img-top"
+                alt="Project 2"
+              />
+              <div class="card-body">
+                <h5 class="card-title fw-bold">Sistem Administrasi Kereta</h5>
+                <p class="card-text">
+                  Pada mata kuliah Basis Data dan Sistem Basis Data, aku dan
+                  kelompokku membuat rancangan sistem administrasi kereta. Mulai
+                  dari ERD, relasional, PDM, DDL dan DML.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+              <img
+                src="img/PROJECT2.jpg"
+                class="card-img-top"
+                alt="Project 3"
+              />
+              <div class="card-body">
+                <h5 class="card-title fw-bold">
+                  Penerapan Kombinatorika dalam Pembagian Kelompok Siswa
+                </h5>
+                <p class="card-text">
+                  Proyek ini dibuat saat mata kuliah Matematika Diskrit.
+                  Menerapkan konsep kombinatorika ke dalam pembagian kelompok
+                  secara otomatis menggunakan bahasa C.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- PROJECT END -->
+
+    <!-- CONTACT START -->
+    <section id="contact" class="p-5 bg-light">
+      <div class="container">
+        <h2 class="fw-bold mb-4 text-center">Contact Me</h2>
+        <p class="mb-4 text-center">
+          Feel like working together? Pop your name, email, and message in the
+          form below!
+        </p>
+
+        <div class="row justify-content-center align-items-center">
+          <div class="col-md-6">
+            <form class="needs-validation" novalidate>
+              <div class="mb-3">
+                <label for="validationCustomName" class="form-label"
+                  >Name</label
+                >
+                <input
+                  type="text"
+                  class="form-control"
+                  id="validationCustomName"
+                  placeholder="Your name"
+                  required
+                />
+                <div class="invalid-feedback">
+                  Name’s missing—mind filling it in?
+                </div>
+              </div>
+
+              <div class="mb-3">
+                <label for="validationCustomEmail" class="form-label"
+                  >Email address</label
+                >
+                <input
+                  type="email"
+                  class="form-control"
+                  id="validationCustomEmail"
+                  placeholder="name@example.com"
+                  required
+                />
+                <div class="invalid-feedback">
+                  I’ll need your email to get back to you!
+                </div>
+              </div>
+
+              <div class="mb-3">
+                <label for="messageTextarea" class="form-label">Message</label>
+                <textarea
+                  class="form-control"
+                  id="messageTextarea"
+                  rows="3"
+                  placeholder="Write your message"
+                  required
+                ></textarea>
+                <div class="invalid-feedback">
+                  Got something to say? Type it in the message!
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-primary w-100">
+                Send Message
+              </button>
+            </form>
+          </div>
+
+          <div class="col-md-6 mt-4 mt-md-0">
+            <div class="ratio ratio-16x9 w-100">
+              <iframe
+                width="560"
+                height="315"
+                src="https://www.youtube.com/embed/TUJdRUBgHG0?si=ttb_lPMY5uuKwgke"
+                title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <script>
+        (() => {
+          "use strict";
+          const forms = document.querySelectorAll(".needs-validation");
+          Array.from(forms).forEach((form) => {
+            form.addEventListener(
+              "submit",
+              (event) => {
+                if (!form.checkValidity()) {
+                  event.preventDefault();
+                  event.stopPropagation();
+                }
+                form.classList.add("was-validated");
+              },
+              false
+            );
+          });
+        })();
+      </script>
+    </section>
+
+    <!-- CONTACT END -->
+
+    <!-- FOOTER START -->
+    <footer class="bg-secondary text-white text-center p-3">
+      <div class="container">
+        <p class="mb-0">© Shinta Aulia Priyatna</p>
+      </div>
+    </footer>
+    <!-- FOOTER END -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
